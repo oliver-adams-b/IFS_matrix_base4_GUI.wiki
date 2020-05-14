@@ -1,0 +1,1 @@
+This is an interactive sketch that allows you to explore the features of square binary matrix representation of a base 4 Iterated Function System. You can find a technical paper on this subject attached in the code.
